@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'GitHub Project Building Completed'
+                echo 'Change GitHub Project Building Completed'
             }
         }
 
